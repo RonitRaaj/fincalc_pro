@@ -1,0 +1,18 @@
+{
+  "name": "fincalc-pro",
+  "version": "1.0.1",
+  "description": "A high-performance utility for calculating interest, EMIs, and loan amortizations.",
+  "keywords": [
+    "finance",
+    "interest",
+    "math",
+    "calculator"
+  ],
+  "license": "ISC",
+  "author": "Ronit_Raj",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
