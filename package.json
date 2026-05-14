@@ -17,10 +17,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RonitRaaj/finclac_pro.git"
+    "url": "git+https://github.com/RonitRaaj/fincalc_pro.git"
   },
   "bugs": {
-    "url": "https://github.com/RonitRaaj/finclac_pro/issues"
+    "url": "https://github.com/RonitRaaj/fincalc_pro/issues"
   },
-  "homepage": "https://github.com/RonitRaaj/finclac_pro#readme"
+  "homepage": "https://github.com/RonitRaaj/fincalc_pro#readme"
 }
