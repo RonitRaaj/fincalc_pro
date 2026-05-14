@@ -1,6 +1,6 @@
 {
   "name": "fincalc-pro",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A high-performance utility for calculating interest, EMIs, and loan amortizations.",
   "keywords": [
     "finance",
